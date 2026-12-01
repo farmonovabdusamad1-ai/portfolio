@@ -128,3 +128,75 @@ footer img{
     width: 230px;
     height: auto;
 }
+@media (max-width: 600px) {
+
+    header {
+        margin-left: 0;
+        margin-right: 0;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+   
+
+    .hero {
+        margin-left: 0;
+        margin-right: 0;
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 30px 15px;
+        gap: 20px;
+    }
+
+    .hero img {
+        width: 220px;
+        height: 220px;
+    }
+
+ 
+
+    .d1 {
+        margin-left: 0;
+        margin-right: 0;
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .div1 {
+        width: auto;
+        height: auto;
+    }
+
+  
+    .sec2 {
+        margin-left: 0;
+        margin-right: 0;
+        padding: 20px 15px;
+    }
+
+    .div2 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .div2 img {
+        width: 100%;
+        height: auto;
+    }
+
+  
+
+    footer {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    footer img {
+        width: 180px;
+    }
+
+}
